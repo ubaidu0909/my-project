@@ -1,0 +1,356 @@
+{
+  "shops": [
+    {
+      "id": "gg2e4ud04",
+      "createdAt": "2026-03-22T17:27:51.718Z",
+      "name": "Main Branch",
+      "location": "Karachi",
+      "owner": "Admin",
+      "license": "Pending",
+      "date": "2026-03-22",
+      "status": "Active",
+      "updatedAt": "2026-03-22T17:32:37.868Z"
+    },
+    {
+      "id": "037qjlt5k",
+      "createdAt": "2026-03-22T17:37:32.775Z",
+      "name": "Karachi North",
+      "location": "North Nazimabad, Karachi",
+      "owner": "John Doe",
+      "license": "Pending",
+      "date": "2026-03-22",
+      "status": "Active",
+      "updatedAt": "2026-03-22T17:41:16.626Z"
+    },
+    {
+      "id": "2tnyxlbpr",
+      "createdAt": "2026-03-22T18:25:17.827Z",
+      "name": "Test ShopKarach",
+      "location": "i South",
+      "owner": "Test Manager",
+      "license": "Pending",
+      "date": "2026-03-22",
+      "status": "Active",
+      "updatedAt": "2026-03-22T18:26:02.577Z"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "ry55v95xp",
+      "createdAt": "2026-03-22T17:28:39.553Z",
+      "serial": "G123",
+      "name": "GLOCK 17",
+      "category": "Pistol",
+      "caliber": "9mm",
+      "location": "Main Branch",
+      "price": 500,
+      "status": "Available",
+      "qty": 36,
+      "updatedAt": "2026-03-22T18:40:01.763Z"
+    },
+    {
+      "id": "c3ex0v58b",
+      "createdAt": "2026-03-22T17:54:28.044Z",
+      "serial": "G2232",
+      "name": "M4",
+      "category": "Rifle",
+      "caliber": "223",
+      "location": "Karachi North",
+      "price": 895.233424882052,
+      "status": "Available",
+      "qty": 20
+    },
+    {
+      "id": "g8dozagac",
+      "createdAt": "2026-03-22T17:56:01.891Z",
+      "serial": "G123",
+      "name": "GLOCK 17",
+      "category": "Pistol",
+      "caliber": "9mm",
+      "location": "Karachi North",
+      "price": 500,
+      "status": "Available",
+      "qty": 50,
+      "updatedAt": "2026-03-22T17:46:36.766Z"
+    },
+    {
+      "id": "87pguer69",
+      "createdAt": "2026-03-22T18:02:15.804Z",
+      "serial": "G123",
+      "name": "GLOCK 17",
+      "category": "Pistol",
+      "caliber": "9mm",
+      "location": "Karachi North",
+      "price": 500,
+      "status": "Available",
+      "qty": 15,
+      "updatedAt": "2026-03-22T17:56:01.886Z"
+    },
+    {
+      "id": "th14upxvt",
+      "createdAt": "2026-03-22T18:05:46.467Z",
+      "serial": "G123",
+      "name": "GLOCK 17",
+      "category": "Pistol",
+      "caliber": "9mm",
+      "location": "Karachi North",
+      "price": 500,
+      "status": "Available",
+      "qty": 5,
+      "updatedAt": "2026-03-22T18:02:15.755Z"
+    },
+    {
+      "id": "o6q4kcaje",
+      "createdAt": "2026-03-22T19:06:10.440Z",
+      "serial": "AM001",
+      "name": "9mm Luger",
+      "category": "Ammunition",
+      "caliber": "9mm",
+      "location": "Karachi North",
+      "price": 0.17904668497641038,
+      "status": "Available",
+      "qty": 99,
+      "fromTransfer": true,
+      "updatedAt": "2026-03-22T19:06:10.460Z"
+    },
+    {
+      "id": "xewoy6vjv",
+      "createdAt": "2026-03-22T18:12:50.914Z",
+      "serial": "G123",
+      "name": "GLOCK 17",
+      "category": "Pistol",
+      "caliber": "9mm",
+      "location": "Karachi North",
+      "price": 500,
+      "status": "Available",
+      "qty": 2,
+      "updatedAt": "2026-03-22T18:05:46.422Z",
+      "fromTransfer": true
+    },
+    {
+      "id": "9muxa50jt",
+      "createdAt": "2026-03-22T18:40:01.998Z",
+      "serial": "G123",
+      "name": "GLOCK 17",
+      "category": "Pistol",
+      "caliber": "9mm",
+      "location": "Karachi North",
+      "price": 500,
+      "status": "Available",
+      "qty": 1,
+      "updatedAt": "2026-03-22T18:12:50.824Z",
+      "fromTransfer": true
+    },
+    {
+      "id": "glf0vnxlu",
+      "createdAt": "2026-03-22T18:52:10.805Z",
+      "serial": "G544",
+      "name": "Beretta",
+      "category": "Pistol",
+      "caliber": "9mm",
+      "location": "Main Branch",
+      "price": 50.133071793394905,
+      "status": "Available",
+      "qty": 15
+    }
+  ],
+  "transfers": [
+    {
+      "id": "TRX-3101",
+      "createdAt": "2026-03-22T17:38:09.803Z",
+      "date": "2026-03-22",
+      "from": "Warehouse A",
+      "to": "Main Armory",
+      "product": "Ammunition",
+      "qty": 1,
+      "notes": "",
+      "status": "Rejected",
+      "updatedAt": "2026-03-22T18:15:36.829Z"
+    },
+    {
+      "id": "TRX-6674",
+      "createdAt": "2026-03-22T17:41:54.733Z",
+      "date": "2026-03-22",
+      "from": "Main Armory",
+      "to": "North Outpost",
+      "product": "Weapon",
+      "qty": "2",
+      "notes": "Final test transfer of 2x GLOCK 17",
+      "status": "Rejected",
+      "updatedAt": "2026-03-22T18:15:58.965Z"
+    },
+    {
+      "id": "TRX-8647",
+      "createdAt": "2026-03-22T17:52:08.620Z",
+      "date": "2026-03-22",
+      "from": "Main Branch",
+      "to": "Karachi North",
+      "itemId": "ry55v95xp",
+      "product": "GLOCK 17 (G123)",
+      "qty": 50,
+      "notes": "sended",
+      "status": "Completed",
+      "updatedAt": "2026-03-22T17:56:01.901Z"
+    },
+    {
+      "id": "TRX-2515",
+      "createdAt": "2026-03-22T18:01:00.712Z",
+      "date": "2026-03-22",
+      "from": "Main Branch",
+      "to": "Karachi North",
+      "itemId": "ry55v95xp",
+      "product": "GLOCK 17 (G123)",
+      "qty": 15,
+      "notes": "",
+      "status": "Completed",
+      "updatedAt": "2026-03-22T18:02:15.922Z"
+    },
+    {
+      "id": "TRX-6616",
+      "createdAt": "2026-03-22T18:05:03.039Z",
+      "date": "2026-03-22",
+      "from": "Main Branch",
+      "to": "Karachi North",
+      "itemId": "ry55v95xp",
+      "product": "GLOCK 17 (G123)",
+      "qty": 5,
+      "notes": "",
+      "status": "Completed",
+      "updatedAt": "2026-03-22T18:05:46.638Z"
+    },
+    {
+      "id": "TRX-9114",
+      "createdAt": "2026-03-22T18:11:23.370Z",
+      "date": "2026-03-22T18:11:23.292Z",
+      "from": "Main Branch",
+      "to": "Karachi North",
+      "itemId": "ry55v95xp",
+      "product": "GLOCK 17 (G123)",
+      "qty": 2,
+      "notes": "",
+      "status": "Completed",
+      "updatedAt": "2026-03-22T18:12:51.037Z"
+    },
+    {
+      "id": "TRX-8173",
+      "createdAt": "2026-03-22T18:29:27.313Z",
+      "date": "2026-03-22T18:29:27.261Z",
+      "from": "Main Branch",
+      "to": "Test ShopKarach",
+      "itemId": "o6q4kcaje",
+      "product": "9mm Luger (AM001)",
+      "qty": 1,
+      "notes": "",
+      "status": "Rejected",
+      "updatedAt": "2026-03-22T19:00:28.233Z"
+    },
+    {
+      "id": "TRX-6253",
+      "createdAt": "2026-03-22T18:32:01.864Z",
+      "date": "2026-03-22T18:32:01.817Z",
+      "from": "Main Branch",
+      "to": "Karachi North",
+      "itemId": "ry55v95xp",
+      "product": "GLOCK 17 (G123)",
+      "qty": 1,
+      "notes": "",
+      "status": "Completed",
+      "updatedAt": "2026-03-22T18:40:02.168Z"
+    },
+    {
+      "id": "TRX-2168",
+      "createdAt": "2026-03-22T18:35:39.339Z",
+      "date": "2026-03-22T18:35:39.242Z",
+      "from": "Main Branch",
+      "to": "Karachi North",
+      "itemId": "ry55v95xp",
+      "product": "GLOCK 17 (G123)",
+      "qty": 77,
+      "notes": "",
+      "status": "Rejected",
+      "updatedAt": "2026-03-22T19:00:41.645Z"
+    },
+    {
+      "id": "TRX-8729",
+      "createdAt": "2026-03-22T19:06:00.518Z",
+      "date": "2026-03-22T19:06:00.494Z",
+      "from": "Main Branch",
+      "to": "Karachi North",
+      "itemId": "o6q4kcaje",
+      "product": "9mm Luger (AM001)",
+      "qty": 1,
+      "notes": "",
+      "status": "Completed",
+      "updatedAt": "2026-03-22T19:06:10.476Z"
+    }
+  ],
+  "sales": [
+    {
+      "id": "2780",
+      "createdAt": "2026-03-22T17:36:40.524Z",
+      "customer": "Jane Smith",
+      "phone": "+923001234567",
+      "date": "2026-03-22T17:36:40.514Z",
+      "items": [
+        "Custom Entry"
+      ],
+      "total": 537.1400549292312,
+      "status": "Completed",
+      "paymentMethod": "Cash"
+    },
+    {
+      "id": "8472",
+      "createdAt": "2026-03-22T17:46:36.733Z",
+      "customer": "Alice Johnson",
+      "phone": "+1234567890",
+      "email": "alice@example.com",
+      "date": "2026-03-22T17:46:36.694Z",
+      "itemId": "ry55v95xp",
+      "location": "Main Branch",
+      "qty": 1,
+      "total": 500.0000071618675,
+      "status": "Completed",
+      "paymentMethod": "Card"
+    }
+  ],
+  "invoices": [
+    {
+      "id": "INV-3941",
+      "createdAt": "2026-03-22T18:55:32.614Z",
+      "client": "Fahad",
+      "date": "2026-03-22",
+      "dueDate": "2026-03-22",
+      "amount": 57.294939192451324,
+      "status": "Pending"
+    }
+  ],
+  "customers": [
+    {
+      "id": "h4050pets",
+      "createdAt": "2026-03-22T17:46:36.850Z",
+      "name": "Alice Johnson",
+      "phone": "+1234567890",
+      "email": "alice@example.com",
+      "license": "Pending",
+      "status": "Active",
+      "totalSpent": 500.0000071618675
+    }
+  ],
+  "compliance_logs": [
+    {
+      "id": "L449",
+      "createdAt": "2026-03-22T19:08:56.936Z",
+      "date": "2026-03-22T19:08:56.899Z",
+      "type": "System Audit",
+      "reference": "Auto-Triggered",
+      "status": "Passed",
+      "notes": "No anomalies detected in bound book"
+    }
+  ],
+  "profile": {
+    "email": "working@armsvault.com",
+    "name": "Ubaid Ullah",
+    "avatar": "UU",
+    "role": "Admin"
+  }
+}
